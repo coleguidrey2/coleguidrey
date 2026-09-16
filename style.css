@@ -6,9 +6,41 @@ body {
   line-height: 1.65;
   color: #111;
   background: #fff;
-  max-width: 660px;
+  max-width: 940px;
   margin: 0 auto;
   padding: 2.5rem 1.5rem 4rem;
+}
+
+.home-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.home-content {
+  flex: 1 1 60%;
+  min-width: 420px;
+  padding-top: 0.6rem;
+}
+
+.home-sidebar {
+  flex: 0 0 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  align-items: stretch;
+}
+
+.chess-card-home {
+  width: 100%;
+  margin: 0;
+  padding-top: 0;
+}
+
+.chess-quote {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
 }
 
 /* Site header */
